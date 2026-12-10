@@ -7,7 +7,7 @@
      /   __________   \       --------------------------------------------------
     |   /          \   |      Role: ................... Backend Developer
     |  | > ~cd nico |  |      Focus: .................. Enterprise Development
-    |  | > java     |  |        Education: .............. Diploma in Systems Development
+    |  | > java     |  |      Education: .............. Diploma in Systems Development
      \________________/                                 Boston City Campus (2025–2027)
       _|____________|_        
      /  [][][][][][]  \       Tech Stack
