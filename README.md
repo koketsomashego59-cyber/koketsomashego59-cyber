@@ -3,7 +3,7 @@
 </p>
 
 ```text
-      .--------------.        git init Nico
+      .--------------.        git init koketsomashego59-cyber
      /   __________   \       --------------------------------------------------
     |   /          \   |      Role: ................... Backend Developer
     |  | > ~cd nico |  |      Focus: .................. Enterprise Development
