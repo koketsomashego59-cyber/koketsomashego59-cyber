@@ -6,7 +6,7 @@
       .--------------.        git init koketsomashego59-cyber
      /   __________   \       --------------------------------------------------
     |   /          \   |      Role: ................... Backend Developer
-    |  | > ~cd nico |  |      Focus: .................. Enterprise Development
+    |  | > ~nico    |  |      Focus: .................. Enterprise Development
     |  | > java     |  |      Education: .............. Diploma in Systems Development
      \________________/                                 Boston City Campus (2025–2027)
       _|____________|_        
@@ -14,16 +14,15 @@
     /  [][][][][][][]  \      --------------------------------------------------
    /____________________\     Languages: .............. Java
    \____________________/     Database: ............... MySQL
-                              Frameworks: ............. Spring Boot, Android App Dev
-       ( (      ) )           Tools: .................. Docker, Git, GitHub, NetBeans,
+                              Frameworks: ............. Maven, Spring Boot, Android App Dev
+       ( (      ) )           Tools: .................. Docker, Github actions, GitHub, NetBeans,
         ) )    ( (                                      Postman, Render
       .------------.          
       |   JAVA     |]         About
       |   MYSQL    |          --------------------------------------------------
-       \__________/           Handle: ................. @koketsomashego59-cyber
-                              Bio: .................... I program using Java and MySQL
-                                                        for databases, with projects
-                                                        tailored to enterprise dev.
+       \__________/           Bio: .................... I program using only Java and MySQL
+                                                        for databases.
+
 ```
 
 <p align="center">
